@@ -16,5 +16,5 @@ Praticar desenvolvimento web e criação de interfaces modernas.
 ## 🔗 Acesse o projeto
 (https://jackson-csilva.github.io/projeto-marvel/)
 
-![preview](https://github.com/user-attachments/assets/a9ecc950-00ce-4998-a36d-b7a5806ba89f)
 
+![Projeto-Marvel](https://github.com/user-attachments/assets/766b8429-c2f8-412c-b486-3e63910878d9)
